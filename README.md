@@ -1,101 +1,64 @@
-<div align="center">
-  <img height="200" src="https://i.pinimg.com/736x/35/5f/ec/355fec20c4861400eccfe05905eea146.jpg"  />
-</div>
+<h1>Hi, I'm Rajesh 👋</h1>
 
-###
+<p>
+  <b>Software Engineer · Full-stack product developer</b><br/>
+  I build backend-heavy products: APIs, databases and the dashboards on top of them.
+</p>
 
-<h1 align="center">Hello there!</h1>
+<p>
+  <a href="https://www.linkedin.com/in/rajesh-k-sde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@sanjaykumar.kedu"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
+  <img src="https://img.shields.io/badge/Chennai,_India-555555?style=flat&logo=googlemaps&logoColor=white" alt="Chennai"/>
+</p>
 
-###
+---
 
-<h5 align="center">I'm  Rajesh - Data Science Grad Thriving in the world of Software Engineering</h5>
+### What I do
 
+- **Software Engineer at TVS Next.** I build and support ERP software for manufacturing clients: ASP.NET Core Web APIs, SQL Server (stored procedures and query tuning), WinForms and Angular front ends, and deployments to UAT and production.
+- **Outside work,** I build products on a modern stack (Next.js, TypeScript, Postgres) to solve problems I've seen first-hand.
+- **Background:** MSc in Applied Data Science (SRM IST, distinction) and BSc in Mathematics. I've also written 8 technical articles on Medium.
 
-###
+---
 
-<h5 align="center">Connect with me through....</h5>
+### 🚀 Featured projects
 
-###
+#### [GateWay](https://github.com/RajeshK1006/GateWay-): LLM API gateway with cost tracking  `in progress`
+A drop-in, OpenAI-compatible gateway that sits between an engineering team and LLM providers. It checks API keys, forwards requests, logs every call and works out what each one cost, so a CTO can see **who is spending what on AI**.
 
-<br clear="both">
+- `POST /api/v1/chat/completions`: OpenAI-compatible endpoint that forwards requests to the provider (Groq)
+- Request logging with per-request cost calculation in INR
+- 🔜 Per-team budgets, rate limiting and a CTO cost dashboard
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/rajesh-k-39665b28a/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  /></a>
-  <a href="https://medium.com/@sanjaykumar.kedu" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="52" height="40" alt="medium logo"  /></a>
-  <a href="https://www.hackerrank.com/profile/rajeshK10" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="52" height="40" alt="hackerrank logo"  /></a>
-  <a href ="https://stackoverflow.com/users/22964105/rajesh-k" target = "_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/stackoverflow/default.svg" width="52" height="40" alt="stackoverflow logo"  /></a>
-</div>
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle ORM` `Playwright` `Vercel`
 
-###
+#### [ProcVault](https://github.com/RajeshK1006/ProcVault): version history for SQL Server stored procedures
+Legacy teams often edit stored procedures straight in SSMS with no history. ProcVault tracks every change, commits each version to Git and emails an alert when a production procedure changes.
 
-<br clear="both">
+`SQL Server` `Git` `Email alerts` `DDL triggers`
 
+#### [Body Life Gym & Fitness](https://body-life.vercel.app): client website
+Website delivered to a real client, deployed on Vercel and signed off by the client.
 
-<h4 align="center">My Tech Stacks</h4>
+`React` `Vercel`
 
-###
+---
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/heroku/heroku-original.svg" height="40" alt="heroku logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
-</div>
+### 🛠️ Tech stack
 
-###
+**Backend:** ASP.NET Core · Node.js / Next.js API routes · REST APIs · xUnit + Moq
+**Frontend:** React · Next.js · Angular · TypeScript · Tailwind · shadcn/ui
+**Data:** SQL Server · PostgreSQL · Drizzle ORM
+**Cloud & tools:** Vercel · AWS · Docker · IIS · Git / GitHub · Playwright
 
-<br clear="both">
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,ts,react,nextjs,angular,tailwind,postgres,docker,aws,vercel,git&perline=12" alt="tech stack"/>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RajeshK1006&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="153" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RajeshK1006&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=RajeshK1006&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="156" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=RajeshK1006&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RajeshK1006&radius=16&theme=nightowl&area=true&order=5&hide_title=true&hide_border=true" height="300" alt="activity-graph graph"  />
-</div>
+---
 
-###
+### 📌 Right now
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RajeshK1006/RajeshK1006/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RajeshK1006/RajeshK1006/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/RajeshK1006/RajeshK1006/output/github-snake.svg" />
-</picture>
+- Building **GateWay** week by week, with every feature shipped through PRs into `main`, then promoted to `qa`, `uat` and `prod`
+- Deepening system design and DSA
+- Open to conversations about **backend / full-stack product engineering** roles
